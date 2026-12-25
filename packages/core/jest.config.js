@@ -18,7 +18,9 @@ export default {
         lib: ['esnext'],
         allowJs: true,
         esModuleInterop: true,
-        moduleResolution: 'node'
+        moduleResolution: 'node',
+        // Compile each file on its own: `npm run typecheck` already checks the tests, more strictly.
+        isolatedModules: true
       }
     }],
   },
